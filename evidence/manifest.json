@@ -1,0 +1,787 @@
+{
+  "revision": "5d4fa67c0543d7f87cacffed638e1d2f25498427",
+  "metadata": [
+    {
+      "source_path": "meta/episodes.jsonl",
+      "sha256": "d18ebc373d139bf6331ebe18ce9e36960220f6246fdb45674fcf88b8eccb08b0",
+      "bytes": 13626
+    },
+    {
+      "source_path": "meta/info.json",
+      "sha256": "57772c23850e58afd7740f74c7a93b81f332b34a33c843291af892fe06fc1088",
+      "bytes": 5738
+    }
+  ],
+  "episodes": [
+    {
+      "episode": 0,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000000.mp4",
+          "sha256": "d844d516cdaa2fa70982f79fb536255cce7ee449df9abad1ebdb23443b650413",
+          "bytes": 3417805,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000000.mp4",
+          "sha256": "f51808794eccb7037e16fdf88ba552591dbac249cb6716454366686437903113",
+          "bytes": 2365043,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000000.mp4",
+          "sha256": "bbfa7e786ab3fc1debfe2c6d3822721e8f1d83fb100f2999f5f4793adcfbc7b5",
+          "bytes": 3822422,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 196017,
+          "sha256": "4d146dfea7bb9651bddd98fb020d1e8e6b067a9f57bc80064b1e9bb9e6efe237",
+          "derived": "000000_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 875194,
+          "sha256": "96ed98e5c62653286b0379cc6d1c63dc2a6b103b1c1273d4868546d73a3b6f88",
+          "derived": "000000_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000007.mp4",
+          "sha256": "2a789144ab6893938b34b71ceede8bdb134c4ffe9a93628cef382bedcaf74c09",
+          "bytes": 2674417,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000007.mp4",
+          "sha256": "fdb3aaf89e3553b36768561ab4afe44b341bd2a950f6a7a7803dca8007d27d21",
+          "bytes": 1861427,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000007.mp4",
+          "sha256": "305abc894b4131a20ea3893f0073d35dfedbeccae9d18489a87b0d50ff6064b6",
+          "bytes": 2476788,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 161496,
+          "sha256": "db3e9b88238e9f7299d48ba3a082b8ebb1645e6b9c77c12bd2f5b35d518e310f",
+          "derived": "000007_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 717836,
+          "sha256": "c293d2ab59de03e0b06e40fc1f8f629a61f913181ee3a726e5394467e74fa116",
+          "derived": "000007_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000008.mp4",
+          "sha256": "0e68778a0c7401ddc468cee48b1e4b81531a1d0b431dbc55736533429b95ee7c",
+          "bytes": 2720586,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000008.mp4",
+          "sha256": "39b23505b7754e94078d5bd64dc3d2e447556552131b7fcb495da83fbc721786",
+          "bytes": 1791539,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000008.mp4",
+          "sha256": "b8fdd47c1ef7074bd620ffe3b67e8f195014bdc23ad3e59300460638b7829590",
+          "bytes": 2393861,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 177771,
+          "sha256": "80cf79a1cc790afa073c7866b01639d223cb86f5ebab7670fdfe4d998a0c5104",
+          "derived": "000008_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 768318,
+          "sha256": "448ae3e70d0fd19e83cabaead9b52d85f1a0b7a569d940ddba8d61e9f64504ed",
+          "derived": "000008_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 20,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000020.mp4",
+          "sha256": "06fda26b8fef2d5f8313bf89f00019cad455297d9042a203319821c89192441b",
+          "bytes": 2686631,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000020.mp4",
+          "sha256": "bf75bfcef054633b1311e82dd337f9a166a837bb450b126cae2378ac6369a95b",
+          "bytes": 1864202,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000020.mp4",
+          "sha256": "13657d691e2a0303ef9a1e6f1d3deb7a3e3ef226c760c95f649118b129f9e44f",
+          "bytes": 2452801,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 145409,
+          "sha256": "5265734b27ed5a4f3920dc762d976982109d0f0b6b9d2b84dcb7bb3c609be321",
+          "derived": "000020_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 604007,
+          "sha256": "8760406774b38eb27ad66bf07099496f334de5dfdec083c60fe632fad48e95fa",
+          "derived": "000020_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 26,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000026.mp4",
+          "sha256": "3dd4bc0a7573dbf7c4e726f1403068c90c10771444bbe6b8907f47683086af2c",
+          "bytes": 2757784,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000026.mp4",
+          "sha256": "50a68002b90645f3562850f69e3e9414e6992686ba11a6327a1f6ae1ffa26bd2",
+          "bytes": 1784454,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000026.mp4",
+          "sha256": "9cbcc673791cbb8d0a7d553b83e1cf805dac3f06e8a6478616ac6457b7426c8f",
+          "bytes": 2619424,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 186031,
+          "sha256": "7e59fe00c432274dafd0b55fe4bfd1bfb7627804c10a7eeaadc08b7f937eeb86",
+          "derived": "000026_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 797333,
+          "sha256": "09cc0ae57a63ea8d36a2c5fd5b12e825bf0c5a80871c9849d83336b0d32ce969",
+          "derived": "000026_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 36,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000036.mp4",
+          "sha256": "e46f8940547b4ea4c409d67c672555612f669e3f990f332760e0526cf574693b",
+          "bytes": 2714911,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000036.mp4",
+          "sha256": "c8aefe61b239c7c0cbd94b73ba193c6f97a4d501b0173fdb006cf2f14e6e82ab",
+          "bytes": 1885526,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000036.mp4",
+          "sha256": "4d66edad4863d4d44acac2867cd6ddc211e9708f7bbd2e0e2a83c330f78edb11",
+          "bytes": 2355254,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 174746,
+          "sha256": "6acdf8e512fb6372945d63fc29e21ce09507b18ca159084e907f69d895ea5e42",
+          "derived": "000036_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 727616,
+          "sha256": "96d8ad8c5141d3e33234644bf0fffbb2b4082748a49a1cc96a37d6549627f3dd",
+          "derived": "000036_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 37,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000037.mp4",
+          "sha256": "63b71a29d0e144c020d68133bb2d5f381f8d397c36e1ed2c0ba8f2e10f3b6368",
+          "bytes": 2700163,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000037.mp4",
+          "sha256": "c55c68ea22575582eb24d83a91aaef53fcc93456460b6bfe4e17fb572d4cf957",
+          "bytes": 1837142,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000037.mp4",
+          "sha256": "0c6cc112c99af4ff8784a79de8ab9cec38eb24e6eae7a21257acf7aab70db782",
+          "bytes": 2555515,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 179916,
+          "sha256": "3d1230c58f12f4253cb69361902de921dce1f4f08fe4e7c4d546d4d6e5cfb262",
+          "derived": "000037_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 771081,
+          "sha256": "e71d8741add70b702970c8c6f1a993f4236a31039662fb82220161615a9150b5",
+          "derived": "000037_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 40,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000040.mp4",
+          "sha256": "f2d0d8f530d8756b2f13ebf4cd8d248a62f306e045466ff931a4c8cecacd7e47",
+          "bytes": 2707095,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000040.mp4",
+          "sha256": "a8a04d1b3d470af6277678efaf73aa996327af5b02ba8359dbf930f98531f6af",
+          "bytes": 1987110,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000040.mp4",
+          "sha256": "ce54afe6c70b2cc630b11964ed0d76b7571433a2c13115416cd8ea15342561a9",
+          "bytes": 2435821,
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 172725,
+          "sha256": "c357b9e2cd7a00639d81dd13537518ef1225f6135dbe9cf5ef070e4c07495f9d",
+          "derived": "000040_A.mp4"
+        },
+        {
+          "frames": 400,
+          "fps": 50,
+          "duration": 8.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 737203,
+          "sha256": "9b63813dcfc557fcbbed4ec3e90064c45871737c5007ade0ae0aa72f6cbe62a4",
+          "derived": "000040_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 61,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000061.mp4",
+          "sha256": "b4decf07e2d2bd2fbe81f50b4476e3daa7f9f390649d895e59bef4ad541a5357",
+          "bytes": 3374010,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000061.mp4",
+          "sha256": "984470c727ed139bbe968b182eeb77a7a1e42b92cd26e7c190e85fb13f58e256",
+          "bytes": 2556624,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000061.mp4",
+          "sha256": "9b2649d967a04384ef30bc59ffb00bd554d5604a3bad1aaa3325fa665c38a5f1",
+          "bytes": 3180642,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 205743,
+          "sha256": "f5f19cd50c999dfdec30c46c053ff3512d2fe99dbcd5086b6636f8b39615637a",
+          "derived": "000061_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 898144,
+          "sha256": "ff4445422d34c2231a9ff5aed95c9b7f007336e0df0b867301776bb08cd34cce",
+          "derived": "000061_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 65,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000065.mp4",
+          "sha256": "20f10a8bfb01b8eeea9cb795f8ccddc9a9310be88668ad7e61c5c1e6ef62f91e",
+          "bytes": 3306165,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000065.mp4",
+          "sha256": "383abd71d86713b6427074ad5d43dc0edb50f9f5de80d44c1ef6e2d86397de47",
+          "bytes": 2497493,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000065.mp4",
+          "sha256": "167f1e9b6efdc37444561157e2d1f82186ca6e44a7571377630bfb88c9741cdd",
+          "bytes": 3376285,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 213107,
+          "sha256": "f32fc9ff60ed61596b9f4440adfa6b701ea486b122bb4a6c8cbf29e6389d6636",
+          "derived": "000065_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 936791,
+          "sha256": "7c33bc9d9be55a105789263c97bf7fd3aebe3aa58bfb0e68eca6ea529bba280c",
+          "derived": "000065_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 70,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000070.mp4",
+          "sha256": "ffce181b09ba808167d30e9783b4f224246205cb2759e387826386324c938222",
+          "bytes": 3430197,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000070.mp4",
+          "sha256": "be0ae6d7f657287281a98218a166da900b99b6c247c65b1cf9d73471d35d7dc4",
+          "bytes": 2592649,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000070.mp4",
+          "sha256": "612a6bdb64e9b1a51c985a1bb53cda134e287d26f0ac2bb69348d356ebc10c10",
+          "bytes": 3506047,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 190804,
+          "sha256": "ff101431cdf07d4e806e922ecc688239763b7212ba2786c2cb37668204a917ef",
+          "derived": "000070_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 790430,
+          "sha256": "3a81de818a3ffb3b80aa18fa786eb909c748f4746f9253953ae50953aaab7122",
+          "derived": "000070_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 85,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000085.mp4",
+          "sha256": "aeafad4e1efa54412a0bc86325878ddd45c37dc18f5d63521d388a9cfed33977",
+          "bytes": 3354477,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000085.mp4",
+          "sha256": "68994b483cdee07f464c56566d83546fa50f0fad4da6b6911283ac56fd92a112",
+          "bytes": 2456198,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000085.mp4",
+          "sha256": "af1abaffaf077db7bca2e000dc3d6cb6f754273764f5aee75cab67d97695e6cd",
+          "bytes": 3465218,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 191793,
+          "sha256": "c59eb0029fd0eef1bc7bb0b75f8a1e32108fb48cc1bdc032f327e6c49f7b6f4c",
+          "derived": "000085_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 824109,
+          "sha256": "af2119d8b2216bdd20cb37266bbb18fa9a1d7cafb0ce266eaf19d6e702ccfe5a",
+          "derived": "000085_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 87,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000087.mp4",
+          "sha256": "620b99f687536d99841b43f248a6e9ce7a3c6e32623bb9aff1d10368b180032e",
+          "bytes": 3380603,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000087.mp4",
+          "sha256": "a53e2ad2c2401115b7b9e3b81719b1534b19a9e47e4770b8ad070f6463053bd3",
+          "bytes": 2381725,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000087.mp4",
+          "sha256": "0deb22d99f91c0bdbf3059f0298fe77d54fb04cf941dd0d0153d8679b520d715",
+          "bytes": 3333424,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 185931,
+          "sha256": "0dbdcb9e77aaa1b15d8ab7f1683269d78a65aa1baa7cb070b388656181af584a",
+          "derived": "000087_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 785726,
+          "sha256": "c4aae400131cb7212aade8094dec41f445a1eb8a5d50e9d750786de570e1b10f",
+          "derived": "000087_B.mp4"
+        }
+      ]
+    },
+    {
+      "episode": 96,
+      "files": [
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_high/episode_000096.mp4",
+          "sha256": "ec45dcd55cf75de80002b2f9d558ccf7a25800da99890be403094d15880cb8f5",
+          "bytes": 3426404,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_left_wrist/episode_000096.mp4",
+          "sha256": "7f12a32680517119ba1ce15d7eb5750e3f11f436ec469d67385eb0d48516329a",
+          "bytes": 2323813,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "source_path": "videos/chunk-000/observation.images.cam_right_wrist/episode_000096.mp4",
+          "sha256": "7db786709ccbb21dfcc39906394253cfb7585f80b3e6bc6bbce1c9b38f3d0df1",
+          "bytes": 3269630,
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 640,
+          "height": 480
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 196200,
+          "sha256": "a8f7d85efa595dac6e1583c2e5be6fa73aee1451863b4b2521f14afc28c41dd9",
+          "derived": "000096_A.mp4"
+        },
+        {
+          "frames": 500,
+          "fps": 50,
+          "duration": 10.0,
+          "width": 1440,
+          "height": 360,
+          "bytes": 835220,
+          "sha256": "7cf00d881122915eba68e843c164f69e92c8c3f1e3c64a85bb4a77fac39901dc",
+          "derived": "000096_B.mp4"
+        }
+      ]
+    }
+  ]
+}

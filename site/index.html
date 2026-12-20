@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Physical AI pilot-scoping study by Parth Vijay Udnoor. Twelve paired robotics episodes, two review conditions, and the evidence needed before a customer pilot.">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Physical AI: From Data to Customer Pilot</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#main" aria-label="Parth Vijay Udnoor, start of case study">Parth Vijay Udnoor<span>Independent study / Physical AI</span></a>
+    <nav aria-label="Main navigation"><a href="#study">Study</a><a href="#findings">Findings</a><a href="#pilot">Customer pilot</a><a href="#sources">Sources</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <p class="eyebrow">Robotics data · Human review · Pilot scoping</p>
+      <p class="opening">When does more robotics data justify more review effort?</p>
+      <div class="hero-grid">
+        <div><h1 id="title">Physical AI:<br>From Data to<br><em>Customer Pilot</em></h1>
+          <p class="hero-description">A small, paired study of camera context and human review. Turning a robotics dataset into a bounded customer question, with evidence clear enough to know what to test next.</p>
+          <a class="text-link" href="#findings">Read the findings</a>
+        </div>
+        <aside class="hero-aside" aria-label="Study at a glance">
+          <div class="technical-mark" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <p class="eyebrow">The question in practice</p>
+          <p class="aside-statement">One overhead view.<br>Two added wrist views.<br><span>Any clearer decision?</span></p>
+          <dl class="study-facts"><div><dt>Research episodes</dt><dd>12 paired</dd></div><div><dt>Held-out observations</dt><dd>24</dd></div><div><dt>Human reviewer</dt><dd>1 novice</dd></div></dl>
+          <p class="small">By Parth Vijay Udnoor<br>Completed pilot-scoping study</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="result-strip"><div class="wrap result-grid"><p><strong>8<span>/12</span></strong><span>The same episodes marked<br>visible in both conditions</span></p><p><strong>0<span>/4</span></strong><span>Overhead-unresolved episodes<br>made visible by added views</span></p><p class="result-note">More camera context did not increase reported visibility in this sample.</p></div></div>
+
+    <section id="study" class="section wrap" aria-labelledby="study-title">
+      <div class="section-heading"><p class="eyebrow">The study</p><h2 id="study-title">Make the task concrete.<br>Keep the comparison fair.</h2></div>
+      <div class="editorial-grid"><div class="prose"><p class="lead">Could a reviewer identify the first clearly visible separation of a cup lid from its cup?</p><p>The source was <a href="https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup/tree/5d4fa67c0543d7f87cacffed638e1d2f25498427">LeRobot’s ALOHA static cup dataset, pinned to one revision</a>. These are short research demonstrations, not a representative sample of production failures.</p><p>One novice reviewer completed 28 human trials. Four calibration trials were excluded from analysis. The remaining 24 observations covered 12 held-out episodes, each reviewed under both conditions.</p><p>The instruction was to watch the entire clip, then replay or seek as needed. Mark the first visible separation, select <strong>uncertain</strong> for obstruction or ambiguity, or <strong>not observed</strong> when no separation was seen. Arm motion alone was insufficient evidence.</p></div>
+      <figure class="view-figure"><div class="figure-label">Review configuration / schematic</div>
+        <div class="configuration"><div class="config-title"><strong>A</strong><span>Overhead only</span></div><div class="view-canvas"><div class="camera overhead"><span class="sight" aria-hidden="true"></span><span>Overhead</span></div><div class="empty-view">Unused canvas</div><div class="empty-view">Unused canvas</div></div></div>
+        <div class="configuration"><div class="config-title"><strong>B</strong><span>Overhead + two wrist cameras</span></div><div class="view-canvas"><div class="camera overhead"><span class="sight" aria-hidden="true"></span><span>Overhead</span></div><div class="camera wrist"><span class="sight" aria-hidden="true"></span><span>Left wrist</span></div><div class="camera wrist"><span class="sight" aria-hidden="true"></span><span>Right wrist</span></div></div></div>
+        <figcaption>Both conditions used a 1440 × 360 canvas. Each view occupied 480 × 360 pixels. The added views changed available context, while the overhead view retained its size. Diagram only; no source video is reproduced here.</figcaption>
+      </figure></div>
+      <div class="method-note"><span class="eyebrow">Order matters</span><p>Six episodes were reviewed in A first and six in B first. Each episode’s other condition appeared in a second pass. This counterbalance helps structure the comparison, but repeated exposure and learning still affect interpretation.</p></div>
+    </section>
+
+    <section id="findings" class="findings" aria-labelledby="findings-title"><div class="section wrap">
+      <div class="section-heading"><p class="eyebrow">Observed findings</p><h2 id="findings-title">More views.<br>The same visible episodes.</h2></div>
+      <div class="editorial-grid"><div class="prose"><p class="lead">The useful result is the boundary of what changed.</p><p>Eight of twelve episodes were marked visible under A and B. None of the four overhead-unresolved episodes became visible with the additional cameras.</p><p>Each condition recorded two uncertain and two not-observed outcomes. Those totals conceal two status changes: episode 000 moved from uncertain to not observed; episode 070 moved the other way. Neither change resolved the event as visible.</p><p class="pull-quote">Reported visibility is a reviewer observation. It is not verified accuracy.</p><p>Without expert reference labels, an apparently visible event could still be wrong. Agreement between two views reviewed by the same person does not establish correctness.</p></div>
+      <figure class="matrix-figure"><div class="figure-label">Paired outcomes / all held-out episodes</div>
+      <table class="outcome-table"><caption class="sr-only">Reported status for each of the 12 held-out episodes, overhead only versus overhead and wrist cameras</caption><thead><tr><th scope="col">Episode</th><th scope="col">A <span>Overhead</span></th><th scope="col">B <span>+ wrists</span></th></tr></thead><tbody>
+      <tr class="changed"><th scope="row">000</th><td><span class="status uncertain">Uncertain</span></td><td><span class="status absent">Not observed</span></td></tr>
+      <tr><th scope="row">007</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">008</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">020</th><td><span class="status absent">Not observed</span></td><td><span class="status absent">Not observed</span></td></tr>
+      <tr><th scope="row">026</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">036</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">037</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">061</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr class="changed"><th scope="row">070</th><td><span class="status absent">Not observed</span></td><td><span class="status uncertain">Uncertain</span></td></tr>
+      <tr><th scope="row">085</th><td><span class="status uncertain">Uncertain</span></td><td><span class="status uncertain">Uncertain</span></td></tr>
+      <tr><th scope="row">087</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      <tr><th scope="row">096</th><td><span class="status visible">Visible</span></td><td><span class="status visible">Visible</span></td></tr>
+      </tbody></table><figcaption>Full paired outcomes, excluding calibration. “Not observed” describes what the reviewer saw; it does not prove the event did not occur.</figcaption></figure></div>
+    </div></section>
+
+    <section class="section wrap timing-section" aria-labelledby="timing-title">
+      <div class="section-heading"><p class="eyebrow">Review effort</p><h2 id="timing-title">A difference in time.<br>An indeterminate effect.</h2></div>
+      <div class="editorial-grid"><figure class="timing-figure"><div class="figure-label">Mean elapsed time / seconds per trial</div><div class="time-row"><div><span>A · Overhead</span><strong>19.95 <small>s</small></strong></div><div class="track"><span style="width:66.5%"></span></div></div><div class="time-row"><div><span>B · Overhead + wrists</span><strong>24.70 <small>s</small></strong></div><div class="track"><span class="accent-bar" style="width:82.3333%"></span></div></div><div class="axis" aria-hidden="true"><span>0 s</span><span>15 s</span><span>30 s</span></div><figcaption>Descriptive means across 12 trials per condition. Both bars use the same zero baseline. These values do not isolate a causal camera effect.</figcaption><dl class="timing-details"><div><dt>Median paired delta, B minus A</dt><dd>+1.38 s</dd></div><div><dt>First-pass mean, both conditions</dt><dd>26.62 s</dd></div><div><dt>Second-pass mean, both conditions</dt><dd>18.03 s</dd></div></dl></figure>
+      <div class="prose"><p class="lead">The added-camera condition had a higher mean. Order and skew complicate the story.</p><p>The median paired difference was much smaller than the gap between means. It also differed by review order: −0.15 seconds for A-first episodes and +11.51 seconds for B-first episodes.</p><p>First-pass trials averaged 26.62 seconds, compared with 18.03 seconds on the second pass. Familiarity with the episode and the interface could influence these times.</p><p>With one novice reviewer, a small sample, skew and order effects, the timing effect remains <strong>indeterminate</strong>. These are not measured production productivity gains, cost savings or ROI.</p><p class="small">Elapsed time includes initial media loading, viewing and local interaction. It excludes onboarding, data transfer, expert quality review and rework.</p></div></div>
+    </section>
+
+    <section class="scenario-section" aria-labelledby="scenario-title"><div class="wrap scenario-grid"><div><p class="eyebrow">A hypothesis for the next study</p><h2 id="scenario-title">Review simply.<br>Escalate deliberately.</h2><p>A possible workflow starts with overhead review and adds camera context only when the outcome remains unresolved.</p></div><div><div class="flow" aria-label="Hypothetical workflow: overhead review, then retain visible labels or escalate unresolved episodes"><div class="flow-start">Overhead review</div><div class="flow-branches"><div><span>Visible</span><strong>Retain label*</strong></div><div><span>Unresolved</span><strong>Review added views</strong></div></div></div><p class="small">*An untested assumption. Retaining overhead-visible labels without checking them could leave errors undetected.</p><p>This is a <strong>hypothetical escalation scenario, not a measured third workflow</strong>. Arithmetic using the separate recorded passes would escalate 4 of 12 episodes, with no extra visible outcomes. A real sequential workflow needs its own quality and time evaluation.</p></div></div></section>
+
+    <section id="pilot" class="section wrap" aria-labelledby="pilot-title"><div class="section-heading"><p class="eyebrow">From study to customer pilot</p><h2 id="pilot-title">Define the evidence<br>before expanding the effort.</h2></div><div class="pilot-intro"><p class="lead">The recommendation is to begin with the simplest review configuration and test a more diverse customer sample before expanding scope.</p><p>A pilot should ask whether extra context resolves meaningful uncertainty at an acceptable review cost. Agree the following with the customer before collection begins.</p></div>
+      <dl class="pilot-criteria"><div><dt>Expert reference labels</dt><dd>Have domain experts establish and adjudicate reference labels, including event timing and ambiguous cases. Measure correctness against that reference.</dd></div><div><dt>A meaningful taxonomy</dt><dd>Define the action, what counts as visible, and when to use uncertain or not observed. Connect labels to a real customer decision.</dd></div><div><dt>A representative sample</dt><dd>Include the customer’s camera availability, task variation, occlusions and failure cases. Agree sample size and coverage before interpreting results.</dd></div><div><dt>Multiple reviewers</dt><dd>Include varied experience, consistent training and balanced review order. Measure agreement and account for learning and repeated exposure.</dd></div><div><dt>Agreed quality and time thresholds</dt><dd>Set acceptable error, uncertainty, timestamp tolerance and elapsed review time. Include expert QA and rework in the workload measurement.</dd></div><div><dt>Escalation yield</dt><dd>Measure how often an additional pass produces a correct, useful resolution, how long it takes, and what errors remain in retained labels.</dd></div></dl>
+    </section>
+
+    <section id="sources" class="sources-section" aria-labelledby="sources-title"><div class="wrap section"><div class="section-heading"><p class="eyebrow">Evidence & authorship</p><h2 id="sources-title">A traceable result.<br>A bounded claim.</h2></div><div class="editorial-grid"><div class="prose"><p>Parth Vijay Udnoor scoped the study, performed the human annotation and interpreted the results. The code was AI-assisted.</p><p>This study contains no gold labels, verified accuracy, model-performance evaluation, Encord integration, measured production productivity or ROI. It provides evidence for designing a customer pilot, not a deployment decision.</p><p>The public report and its generator use “short laboratory research demonstrations.” The unsupported descriptor “edited” was corrected only in that report and generator; the observations were not changed.</p></div><div class="source-links"><a href="https://github.com/Parthhhhhh30/physical-ai-pilot-scoping"><span>Repository & reproducibility</span><strong>Read the source and recorded evidence</strong></a><a href="https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup/tree/5d4fa67c0543d7f87cacffed638e1d2f25498427"><span>Original pinned dataset</span><strong>lerobot/aloha_static_vinh_cup</strong></a><a href="https://github.com/Parthhhhhh30/physical-ai-pilot-scoping/blob/main/docs/VALIDATION.md"><span>Validation record</span><strong>See checks and their limits</strong></a><p class="small revision">Dataset revision<br><code>5d4fa67c0543d7f87cacffed638e1d2f25498427</code></p></div></div></div></section>
+  </main>
+  <footer class="wrap footer"><p>Parth Vijay Udnoor</p><p>Physical AI: From Data to Customer Pilot</p><a href="#main">Back to top</a></footer>
+</body>
+</html>

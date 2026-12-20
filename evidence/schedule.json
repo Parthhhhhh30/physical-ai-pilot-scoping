@@ -1,0 +1,198 @@
+[
+  {
+    "episode": 40,
+    "mode": "A",
+    "frames": 400,
+    "calibration": true,
+    "id": "T01"
+  },
+  {
+    "episode": 40,
+    "mode": "B",
+    "frames": 400,
+    "calibration": true,
+    "id": "T02"
+  },
+  {
+    "episode": 65,
+    "mode": "A",
+    "frames": 500,
+    "calibration": true,
+    "id": "T03"
+  },
+  {
+    "episode": 65,
+    "mode": "B",
+    "frames": 500,
+    "calibration": true,
+    "id": "T04"
+  },
+  {
+    "episode": 61,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T05"
+  },
+  {
+    "episode": 0,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T06"
+  },
+  {
+    "episode": 87,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T07"
+  },
+  {
+    "episode": 96,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T08"
+  },
+  {
+    "episode": 85,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T09"
+  },
+  {
+    "episode": 37,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T10"
+  },
+  {
+    "episode": 36,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T11"
+  },
+  {
+    "episode": 20,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T12"
+  },
+  {
+    "episode": 26,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T13"
+  },
+  {
+    "episode": 7,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T14"
+  },
+  {
+    "episode": 70,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T15"
+  },
+  {
+    "episode": 8,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T16"
+  },
+  {
+    "episode": 96,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T17"
+  },
+  {
+    "episode": 8,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T18"
+  },
+  {
+    "episode": 37,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T19"
+  },
+  {
+    "episode": 26,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T20"
+  },
+  {
+    "episode": 7,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T21"
+  },
+  {
+    "episode": 61,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T22"
+  },
+  {
+    "episode": 70,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T23"
+  },
+  {
+    "episode": 87,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T24"
+  },
+  {
+    "episode": 0,
+    "mode": "A",
+    "frames": 500,
+    "calibration": false,
+    "id": "T25"
+  },
+  {
+    "episode": 20,
+    "mode": "A",
+    "frames": 400,
+    "calibration": false,
+    "id": "T26"
+  },
+  {
+    "episode": 36,
+    "mode": "B",
+    "frames": 400,
+    "calibration": false,
+    "id": "T27"
+  },
+  {
+    "episode": 85,
+    "mode": "B",
+    "frames": 500,
+    "calibration": false,
+    "id": "T28"
+  }
+]

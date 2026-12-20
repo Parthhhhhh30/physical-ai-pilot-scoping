@@ -1,0 +1,226 @@
+[
+  {
+    "id": "T01",
+    "status": "visible",
+    "timestamp": 5.494,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 93.231
+  },
+  {
+    "id": "T02",
+    "status": "visible",
+    "timestamp": 5.749,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 23.429
+  },
+  {
+    "id": "T03",
+    "status": "visible",
+    "timestamp": 8.75,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 42.433
+  },
+  {
+    "id": "T04",
+    "status": "visible",
+    "timestamp": 8.998,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 24.385
+  },
+  {
+    "id": "T05",
+    "status": "visible",
+    "timestamp": 8.024,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 25.106
+  },
+  {
+    "id": "T06",
+    "status": "not_observed",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 46.79
+  },
+  {
+    "id": "T07",
+    "status": "visible",
+    "timestamp": 6.251,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 22.143
+  },
+  {
+    "id": "T08",
+    "status": "visible",
+    "timestamp": 7.995,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 32.959
+  },
+  {
+    "id": "T09",
+    "status": "uncertain",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 39.021
+  },
+  {
+    "id": "T10",
+    "status": "visible",
+    "timestamp": 6.694,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 29.775
+  },
+  {
+    "id": "T11",
+    "status": "visible",
+    "timestamp": 7.756,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 20.971
+  },
+  {
+    "id": "T12",
+    "status": "not_observed",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 33.439
+  },
+  {
+    "id": "T13",
+    "status": "visible",
+    "timestamp": 6.504,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 18.752
+  },
+  {
+    "id": "T14",
+    "status": "visible",
+    "timestamp": 7.51,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 19.321
+  },
+  {
+    "id": "T15",
+    "status": "not_observed",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 13.074
+  },
+  {
+    "id": "T16",
+    "status": "visible",
+    "timestamp": 7.004,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 18.135
+  },
+  {
+    "id": "T17",
+    "status": "visible",
+    "timestamp": 8.014,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 21.808
+  },
+  {
+    "id": "T18",
+    "status": "visible",
+    "timestamp": 6.751,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 18.587
+  },
+  {
+    "id": "T19",
+    "status": "visible",
+    "timestamp": 6.75,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 17.898
+  },
+  {
+    "id": "T20",
+    "status": "visible",
+    "timestamp": 6.502,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 20.243
+  },
+  {
+    "id": "T21",
+    "status": "visible",
+    "timestamp": 7.503,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 22.088
+  },
+  {
+    "id": "T22",
+    "status": "visible",
+    "timestamp": 7.939,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 26.025
+  },
+  {
+    "id": "T23",
+    "status": "uncertain",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 12.327
+  },
+  {
+    "id": "T24",
+    "status": "visible",
+    "timestamp": 6,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 20.3
+  },
+  {
+    "id": "T25",
+    "status": "uncertain",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 11.843
+  },
+  {
+    "id": "T26",
+    "status": "not_observed",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 11.655
+  },
+  {
+    "id": "T27",
+    "status": "visible",
+    "timestamp": 7.759,
+    "completed_playback": true,
+    "watched_seconds": 8,
+    "elapsed_seconds": 19.494
+  },
+  {
+    "id": "T28",
+    "status": "uncertain",
+    "timestamp": null,
+    "completed_playback": true,
+    "watched_seconds": 10,
+    "elapsed_seconds": 14.053
+  }
+]
