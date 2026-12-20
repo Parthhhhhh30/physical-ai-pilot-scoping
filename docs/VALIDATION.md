@@ -45,4 +45,11 @@ The observations are reported visibility judgments by one novice reviewer. They 
 
 ## Hosting handoff
 
-`site/vercel.json` configures framework `null`, output directory `.` and an empty build command. The website has no backend, third-party media, external fonts, scripts or dependencies. Hosting should use `site/` as its project root. No push or deployment was performed. The README contains no published site link; the enclosing publication process must confirm the final URL before adding it.
+`site/vercel.json` configures framework `null`, output directory `.` and an empty build command. The website has no backend, third-party media, external fonts, scripts or dependencies. Hosting should use `site/` as its project root. During the initial isolated build check, no push or deployment was performed.
+
+
+## Final publication verification
+
+Subsequent recorded Mac terminal output confirmed all six tests passed and exact reproduction of both reports. Desktop and mobile screenshots were captured; mobile visual quality has not been independently inspected. The initial isolated HTTP test failure above is retained as historical evidence and was not bypassed.
+
+The four committed static-site files were deployed to the existing Vercel project without altering the study source or observations. Vercel reported production READY, and a cloud browser loaded the public [case study](https://physical-ai-pilot-scoping.vercel.app/) and rendered its desktop opening section. The README links to that public URL. No paid upgrade or additional data collection was required.
