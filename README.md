@@ -1,6 +1,6 @@
 # Physical AI: From Data to Customer Pilot
 
-**Parth Vijay Udnoor**
+
 
 **[View the live case study](https://physical-ai-pilot-scoping.vercel.app)**
 
@@ -56,4 +56,3 @@ The overhead-first escalation scenario in the report is hypothetical, not a meas
 
 A customer pilot needs expert reference labels, a meaningful taxonomy, a representative sample, multiple reviewers, agreed quality and time thresholds, and measured escalation yield. Begin with the simplest review configuration and establish whether added context produces correct, useful resolutions at an acceptable review cost.
 
-Parth Vijay Udnoor scoped the study, performed human annotation and interpreted the results. Code was AI-assisted. The public copy corrects the unsupported descriptor “edited” only in the generated report and its generator, using “short laboratory research demonstrations”; observations were unchanged. This publication task did not edit the source or evidence.
