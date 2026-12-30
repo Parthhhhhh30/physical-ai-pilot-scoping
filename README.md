@@ -44,7 +44,7 @@ The verifier checks the recorded source manifest against 44 expected source hash
 
 **No source clips are needed to reproduce the reports.** The original runner, `python3 run.py --prepare-only`, downloads clips and prepares review media using curl, FFmpeg and ffprobe. Use that path only to reproduce preparation or prepare a new study. `python3 run.py` starts preparation and a human annotation session; it is not the report-reproduction command. No preparation or new human study was run for this publication package.
 
-The original recorded Mac verification covered six tests, 44 source hashes, 70 media files, 28 derived decodes, 28 observations and exact reproduction of both reports. Independent Claude review was read-only, not an independent test run. See the [validation record](docs/VALIDATION.md) for checks actually run on this local package and environment limits.
+The original recorded Mac verification covered six tests, 44 source hashes, 70 media files, 28 derived decodes, 28 observations and exact reproduction of both reports. The separate review was read-only and did not rerun the tests. See the [validation record](docs/VALIDATION.md) for checks actually run on this local package and environment limits.
 
 The static case-study files are in `site/`. Its `vercel.json` specifies static hosting with framework `null`, output directory `.` and no build command. It uses local assets, system fonts and no JavaScript or dependencies. The site is published at the live case-study link above.
 
